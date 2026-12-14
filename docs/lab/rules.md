@@ -75,7 +75,7 @@ By entering the lab or operating any equipment, you acknowledge and agree that:
 
 ## House rules
 
-- **Access.** The lab is open to members during public evenings (Tuesday
+- **Access.** The lab is open to members during public evenings (every second Tuesday,
   18:00 – 21:00) and to members who have obtained key access. Non-members
   may visit as guests of a member who is present throughout the visit.
 

@@ -3,7 +3,7 @@
 Internal documentation for members, visitors and board of the Winterthur Robotics Lab.
 
 The lab is located at **Technoparkstrasse 2, 8406 Winterthur** (Technopark Winterthur).
-Public evenings run every Tuesday from 18:00 to 21:00.
+Public evenings run every second Tuesday from 18:00 to 21:00, starting on 2 February 2027.
 
 ## What's here
 
